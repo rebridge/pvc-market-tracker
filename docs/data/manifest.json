@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T04:26:48.609Z",
+  "generated": "2026-12-16T06:44:19.948Z",
   "generator": "scripts/fetch-data.mjs",
   "series": [
     {
@@ -14,10 +14,10 @@
       "url": "https://fred.stlouisfed.org/series/WPU0662",
       "note": "Producer Price Index for thermoplastic resins and plastics materials. PVC sits in this basket alongside polyethylene, polypropylene and polystyrene. It is the closest free, official stand-in for the PVC contract price Plastics News used to publish.",
       "ok": true,
-      "updated": "2026-11-13T20:36:37.808Z",
-      "latestDate": "2026-10-01",
-      "latestValue": 286.777,
-      "count": 551,
+      "updated": "2026-12-16T06:44:19.948Z",
+      "latestDate": "2026-11-01",
+      "latestValue": 290.373,
+      "count": 552,
       "error": null
     },
     {
@@ -32,10 +32,10 @@
       "url": "https://fred.stlouisfed.org/series/PCU326122326122",
       "note": "Producer Price Index for U.S. plastics pipe and pipe fitting manufacturers. This is the selling-price side of the business, so the gap between it and the resin index is a rough read on converter margins.",
       "ok": true,
-      "updated": "2026-11-13T20:36:37.808Z",
-      "latestDate": "2026-10-01",
-      "latestValue": 450.229,
-      "count": 401,
+      "updated": "2026-12-16T06:44:19.948Z",
+      "latestDate": "2026-11-01",
+      "latestValue": 453.558,
+      "count": 402,
       "error": null
     },
     {
