@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:53:10.329Z",
+  "generated": "2026-12-23T19:40:35.860Z",
   "generator": "scripts/fetch-data.mjs",
   "series": [
     {
@@ -50,10 +50,10 @@
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
       "note": "West Texas Intermediate crude at Cushing, Oklahoma. Oil drives PVC costs in Europe and Asia, where ethylene is made from naphtha. In the U.S. its effect on PVC is indirect: it moves sentiment, freight and export pricing more than it moves the resin's own feedstock cost.",
       "ok": true,
-      "updated": "2026-12-16T21:53:10.329Z",
-      "latestDate": "2026-12-15",
-      "latestValue": 77.73,
-      "count": 9566,
+      "updated": "2026-12-23T19:40:35.860Z",
+      "latestDate": "2026-12-22",
+      "latestValue": 86.64,
+      "count": 9571,
       "error": null
     },
     {
@@ -68,10 +68,10 @@
       "url": "https://fred.stlouisfed.org/series/DHHNGSP",
       "note": "U.S. PVC is made from ethylene cracked from ethane, a natural gas liquid, plus chlorine made with a lot of electricity. That makes natural gas the more direct cost indicator for domestic PVC than crude oil.",
       "ok": true,
-      "updated": "2026-12-16T21:53:10.329Z",
-      "latestDate": "2026-12-15",
-      "latestValue": 3.29,
-      "count": 5751,
+      "updated": "2026-12-23T19:40:35.860Z",
+      "latestDate": "2026-12-22",
+      "latestValue": 2.7,
+      "count": 5756,
       "error": null
     }
   ]
